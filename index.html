@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esmalteria da Lis</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="nav-brand">
+                <h2>Esmalteria da Lis</h2>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#servicos">Serviços</a></li>
+                <li><a href="#galeria">Galeria</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1>Unhas que transformam, autoestima que floresce: descubra os serviços exclusivos da Esmalteria da
+                    Lis!</h1>
+                <button class="cta-button" onclick="scrollToContact()">Agendar um horário</button>
+            </div>
+            <div class="hero-image">
+                <img src="./image/removed.png" alt="Esmaltes coloridos">
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Sobre a Esmalteria da Lis</h2>
+                    <p>Ter unhas bem cuidadas vai muito além da estética: é um gesto de autoestima, elegância e
+                        autocuidado.
+                        <br>
+                        Na Esmalteria da Lis, cada detalhe é pensado para que você viva uma experiência única, com
+                        atenção,
+                        carinho e qualidade em cada atendimento.
+                    </p>
+                    <p>
+                        Oferecemos desde a manicure tradicional até técnicas mais avançadas, como blindagem e esmaltação
+                        em gel, sempre com produtos de excelência e um toque especial de cuidado.
+                    </p>
+                    <p>
+                        Confira nossa carta de serviços e encontre a opção ideal para você. <b>Sua transformação começa
+                            aqui, na Esmalteria da Lis.</b>
+                    </p>
+                </div>
+            </div>
+            
+            <!-- Sobre a Profissional -->
+            <div class="professional-info">
+                <div class="professional-card">
+                    <div class="professional-image">
+                        <img src="./image/Lis-51 2.jpg" alt="Lis - Especialista em Unhas">
+                    </div>
+                    <div class="professional-details">
+                        <h3>Lis - Especialista em Unhas</h3>
+                        <div class="credentials">
+                            <div class="credential-item">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span>Formação em Nail Art - Instituto de Beleza SP</span>
+                            </div>
+                            <div class="credential-item">
+                                <i class="fas fa-certificate"></i>
+                                <span>Certificação em Esmaltação em Gel</span>
+                            </div>
+                            <div class="credential-item">
+                                <i class="fas fa-star"></i>
+                                <span>5+ anos de experiência</span>
+                            </div>
+                            <div class="credential-item">
+                                <i class="fas fa-heart"></i>
+                                <span>Especialista em Blindagem</span>
+                            </div>
+                        </div>
+                        <p class="professional-description">
+                            Apaixonada pela arte de cuidar das unhas, Lis combina técnica refinada com atenção aos detalhes. 
+                            Cada cliente recebe um atendimento personalizado, garantindo resultados que superam expectativas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="servicos" class="services">
+        <div class="container">
+            <h2>Serviços</h2>
+
+            <div class="services-carousel-container">
+                <div class="services-carousel">
+                    <div class="service-card">
+                        <h3>Manicure Clássica</h3>
+                        <img src="./image/Lis-51 2.jpg" alt="Manicure Clássica" class="service-img">
+                        <button class="saiba-mais-btn" onclick="openModal('modal-manicure')">Saiba mais</button>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Pedicure Clássica</h3>
+                        <img src="./image/removed.png" alt="Pedicure Clássica" class="service-img">
+                        <button class="saiba-mais-btn" onclick="openModal('modal-pedicure-classica')">Saiba mais</button>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Esmaltação em Gel</h3>
+                        <img src="./image/Lis-51 2.jpg" alt="Esmaltação em Gel" class="service-img">
+                        <button class="saiba-mais-btn" onclick="openModal('modal-esmaltacao-gel')">Saiba mais</button>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Blindagem</h3>
+                        <img src="./image/Lis-51 2.jpg" alt="Blindagem" class="service-img">
+                        <button class="saiba-mais-btn" onclick="openModal('modal-blindagem')">Saiba mais</button>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Manicure Perfeita</h3>
+                        <img src="./image/removed.png" alt="Manicure Perfeita" class="service-img">
+                        <button class="saiba-mais-btn" onclick="openModal('modal-manicure-perfeita')">Saiba mais</button>
+                    </div>
+
+                    <div class="service-card">
+                        <h3>Decorações</h3>
+                        <img src="./image/Lis-51 2.jpg" alt="Decorações" class="service-img">
+                        <button class="saiba-mais-btn" onclick="openModal('modal-decoracoes')">Saiba mais</button>
+                    </div>
+                </div>
+                
+                
+                <div class="carousel-dots">
+                    <span class="dot active" onclick="currentService(1)"></span>
+                    <span class="dot" onclick="currentService(2)"></span>
+                    <span class="dot" onclick="currentService(3)"></span>
+                    <span class="dot" onclick="currentService(4)"></span>
+                </div>
+            </div>
+
+            <!-- Modal Manicure Clássica -->
+            <div id="modal-manicure" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('modal-manicure')">&times;</span>
+                    <h3>Manicure Clássica</h3>
+                    <p>O serviço inclui higienização completa, remoção delicada da cutícula, lixamento para dar forma às unhas e aplicação do esmalte da sua escolha, com acabamento impecável.</p>
+                    <p>O resultado? Unhas elegantes, bem cuidadas e prontas para realçar sua autoestima no dia a dia!</p>
+                    
+                    <div class="carousel">
+                        <img src="./image/image0 (1).jpeg" class="carousel-img active">
+                        <img src="./image/image0.jpeg" class="carousel-img">
+                        <img src="./image/image2.jpeg" class="carousel-img">
+                        <img src="./image/image2 (1).jpeg" class="carousel-img">
+                        <img src="./image/image7.jpeg" class="carousel-img">
+                        <div class="carousel-controls">
+                            <button onclick="prevSlide()">◀</button>
+                            <button onclick="nextSlide()">▶</button>
+                        </div>
+                    </div>
+
+                    <div class="price-agenda">
+                        <span class="price">R$ 50,00</span>
+                        <button class="agenda-btn" onclick="openWhatsApp()">Agendar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal Pedicure Clássica -->
+            <div id="modal-pedicure-classica" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('modal-pedicure-classica')">&times;</span>
+                    <h3>Pedicure Clássica</h3>
+                    <p>Todo o cuidado que seus pés merecem:
+                        Higienização completa,
+                        Remoção delicada das cutículas,
+                        Lixamento e modelagem das unhas,
+                        além da aplicação do esmalte da sua escolha, com acabamento impecável. A esfoliação 
+                        garante hidratação e sensação de limpeza o que resulta em pés macios, unhas alinhadas e uma sensação renovadora de cuidado e autoestima.
+                    </p>
+                    
+                    <div class="carousel">
+                        <img src="./image/removed.png" class="carousel-img active">
+                        <img src="./image/Lis-51 2.jpg" class="carousel-img">
+                        <div class="carousel-controls">
+                            <button onclick="prevSlide()">◀</button>
+                            <button onclick="nextSlide()">▶</button>
+                        </div>
+                    </div>
+
+                    <div class="price-agenda">
+                        <span class="price">R$ 45,00</span>
+                        <button class="agenda-btn" onclick="openWhatsApp()">Agendar</button>
+                    </div>
+                </div>
+            </div>
+
+            <div id="modal-esmaltacao-gel" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('modal-esmaltacao-gel')">&times;</span>
+                    <h3>Esmaltação em Gel</h3>
+                    <p>Unha da mulher moderna pois une praticidade, brilho intenso e secagem ultra rápida!<br>
+                    Esse serviço te deixa com unhas impecáveis por muito mais tempo, pode durar de 14 à 21 dias, sem perder o brilho
+                e sem descascar!<br>
+                        Nesse serviço já está incluso a Manicure combinada, Alinhamento de Lâmina e esmaltação em gel.
+                    </p>
+                    
+                    <div class="carousel">
+                        <img src="./image/Lis-51 2.jpg" class="carousel-img active">
+                        <img src="./image/removed.png" class="carousel-img">
+                        <div class="carousel-controls">
+                            <button onclick="prevSlide()">◀</button>
+                            <button onclick="nextSlide()">▶</button>
+                        </div>
+                    </div>
+
+                    <div class="price-agenda">
+                        <span class="price">R$ 125,00</span>
+                        <button class="agenda-btn" onclick="openWhatsApp()">Agendar</button>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+            <!-- Modal Blindagem -->
+            <div id="modal-blindagem" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('modal-blindagem')">&times;</span>
+                    <h3>Blindagem</h3>
+                    <p>Alinhamento de Lâmina também conhecido como Blindagem é indicado para quem tem unhas onduladas
+                        e frágeis. Promove alinhamento de imperfeições e fornece Fortalecimento artificial.
+                    </p>
+                    
+                    <div class="carousel">
+                        <img src="./image/Lis-51 2.jpg" class="carousel-img active">
+                        <img src="./image/removed.png" class="carousel-img">
+                        <div class="carousel-controls">
+                            <button onclick="prevSlide()">◀</button>
+                            <button onclick="nextSlide()">▶</button>
+                        </div>
+                    </div>
+
+                    <div class="price-agenda">
+                        <span class="price">R$ 105,00</span>
+                        <button class="agenda-btn" onclick="openWhatsApp()">Agendar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal Manicure Perfeita -->
+            <div id="modal-manicure-perfeita" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('modal-manicure-perfeita')">&times;</span>
+                    <h3>Manicure Perfeita</h3>
+                    <p>A técnica mais moderna e precisa no cuidado com as unhas.<br>
+                        A Manicure Perfeita, também conhecida como Cuticulagem Russa, consiste na remoção minuciosa e delicada das cutículas com o auxílio de brocas específicas,
+                        garantindo um acabamento limpo, uniforme e que garante acabamento impecável por 14 dias.<br>
+                        <b>Somente remoção da cutícula</b>
+                    </p>
+                    
+                    <div class="carousel">
+                        <img src="./image/removed.png" class="carousel-img active">
+                        <img src="./image/Lis-51 2.jpg" class="carousel-img">
+                        <div class="carousel-controls">
+                            <button onclick="prevSlide()">◀</button>
+                            <button onclick="nextSlide()">▶</button>
+                        </div>
+                    </div>
+
+                    <div class="price-agenda">
+                        <span class="price">R$ 60,00</span>
+                        <button class="agenda-btn" onclick="openWhatsApp()">Agendar</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal Decorações -->
+            <div id="modal-decoracoes" class="modal">
+                <div class="modal-content">
+                    <span class="close" onclick="closeModal('modal-decoracoes')">&times;</span>
+                    <h3>Decorações</h3>
+                    <p>As decorações são feitas de forma exclusiva em cada cliente, podem ser feitas tanto na manicure clássica quanto na esmaltação em gel, mediante
+                        a disponibilidade da profissional. Cada desenho exige um tempo pois é feito no pincel diretamente na unha da cliente, portanto
+                        cada decoração tem seu valor que pode variar.
+                    </p>
+                    
+                    <div class="carousel">
+                        <img src="./image/Lis-51 2.jpg" class="carousel-img active">
+                        <img src="./image/removed.png" class="carousel-img">
+                        <div class="carousel-controls">
+                            <button onclick="prevSlide()">◀</button>
+                            <button onclick="nextSlide()">▶</button>
+                        </div>
+                    </div>
+
+                    <div class="price-agenda">
+                        <span class="price">A partir de R$ 3,00</span>
+                        <button class="agenda-btn" onclick="openWhatsApp()">Agendar</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galeria" class="gallery">
+        <div class="container">
+            <h2>Nossos Trabalhos</h2>
+            <p>Conheça alguns dos nossos trabalhos mais recentes</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openGalleryModal(0)">
+                    <img src="./image/image0 (1).jpeg" alt="Manicure com Decoração">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Manicure com Decoração</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openGalleryModal(1)">
+                    <img src="./image/image0.jpeg" alt="Esmaltação em Gel">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Esmaltação em Gel</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openGalleryModal(2)">
+                    <img src="./image/image2.jpeg" alt="Blindagem">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Blindagem</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openGalleryModal(3)">
+                    <img src="./image/image2 (1).jpeg" alt="Nail Art">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Nail Art</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openGalleryModal(4)">
+                    <img src="./image/image3 (1).jpeg" alt="Pedicure">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Pedicure</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openGalleryModal(5)">
+                    <img src="./image/image7.jpeg" alt="Manicure Clássica">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Manicure Clássica</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openGalleryModal(6)">
+                    <img src="./image/image8.jpeg" alt="Decorações Especiais">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Decorações Especiais</span>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" onclick="openGalleryModal(7)">
+                    <img src="./image/image9.jpeg" alt="Esmaltação Francesinha">
+                    <div class="gallery-overlay">
+                        <i class="fas fa-search-plus"></i>
+                        <span>Esmaltação Francesinha</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div id="gallery-modal" class="gallery-modal">
+        <div class="gallery-modal-content">
+            <span class="gallery-close" onclick="closeGalleryModal()">&times;</span>
+            <img id="gallery-modal-img" src="" alt="">
+            <div class="gallery-modal-info">
+                <h3 id="gallery-modal-title"></h3>
+                <p id="gallery-modal-desc"></p>
+            </div>
+            <div class="gallery-modal-controls">
+                <button onclick="prevGalleryImage()">◀</button>
+                <span id="gallery-counter">1 / 8</span>
+                <button onclick="nextGalleryImage()">▶</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section id="depoimentos" class="testimonials">
+        <div class="container">
+            <h2>Depoimentos de quem já passou por aqui</h2>
+            
+            <div class="testimonials-carousel-container">
+                <div class="testimonials-carousel">
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"Mariaaa estou apaixonada, muito obrigada por cada detalhe das unhas, ficaram incríveis..."
+                            </p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                                alt="Ana Silva">
+                            <span>Ana Silva</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"Já fiz várias manicures lindas com a Lis, ela é uma ótima profissional, adoro como ela é
+                                paciente e delicada diferente de muitas, não machuca na hora de fazer e ficam lindas no
+                                final!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                                alt="Carla Santos">
+                            <span>Carla Santos</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"Ótima manicure, simpática demais, as unhas feitas por ela são da melhor qualidade podem
+                                fazer sem medo!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                                alt="Fernanda Costa">
+                            <span>Fernanda Costa</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"As manicures da Esmalteria da Lis são maravilhosas, toda semana eu quero fazer, não recomendo outro
+                                lugar!!! Todas são bem feitas, dura muito muito tempo, preço acessível e além de tudo a
+                                Lis tem mãos de fada!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                                alt="Juliana Lima">
+                            <span>Juliana Lima</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"Serviço excepcional! A Lis é muito cuidadosa e atenciosa. Minhas unhas ficaram perfeitas e duraram muito tempo. Recomendo de olhos fechados!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                                alt="Mariana Oliveira">
+                            <span>Mariana Oliveira</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial">
+                        <div class="testimonial-content">
+                            <p>"Ambiente acolhedor e profissional de primeira qualidade. A Lis transformou minhas unhas e minha autoestima. Não troco por nada!"</p>
+                        </div>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=100&q=80"
+                                alt="Patricia Santos">
+                            <span>Patricia Santos</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="carousel-dots-testimonials">
+                    <span class="dot active" onclick="currentTestimonial(1)"></span>
+                    <span class="dot" onclick="currentTestimonial(2)"></span>
+                    <span class="dot" onclick="currentTestimonial(3)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2>Entre em contato com a gente!</h2>
+            <p>Entre em contato com a Esmalteria da Lis, queremos tirar suas dúvidas, ouvir suas críticas e sugestões.</p>
+            
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <h3>Informações de Contato</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <strong>Telefone</strong>
+                                <span>(11) 99999-9999</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <span>esmalteriadalis@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <strong>Endereço</strong>
+                                <span>Rua das Flores, 123<br>Vila Madalena - São Paulo/SP<br>CEP: 05434-000</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="cta-button" onclick="openWhatsApp()">Agendar pelo WhatsApp</button>
+                </div>
+                
+                <div class="contact-card">
+                    <h3>Horários de Funcionamento</h3>
+                    <div class="schedule-info">
+                        <div class="schedule-item">
+                            <span class="day">Segunda a Sexta</span>
+                            <span class="time">09:00 - 18:00</span>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="day">Sábado</span>
+                            <span class="time">08:00 - 16:00</span>
+                        </div>
+                        <div class="schedule-item">
+                            <span class="day">Domingo</span>
+                            <span class="time">Fechado</span>
+                        </div>
+                    </div>
+                    <div class="booking-policy">
+                        <h4>Políticas de Agendamento</h4>
+                        <ul>
+                            <li>Agendamento com até 24h de antecedência</li>
+                            <li>Cancelamento até 2h antes do horário</li>
+                            <li>Remarcação sem custo adicional</li>
+                            <li>Pagamento à vista ou PIX</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Esmalteria da Lis</p>
+            <p>Todos os direitos reservados.</p>
+            <p>©2024, by Vitor Antero</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
